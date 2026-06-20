@@ -1,0 +1,214 @@
+{
+  "user": [
+    {
+      "name": "Krithika",
+      "password": "Krithika",
+      "email": "k@gmail.com",
+      "role": "admin",
+      "id": "eCQeQ7TxejE"
+    },
+    {
+      "name": "Maya",
+      "password": "Krithika",
+      "email": "M@gmail.com",
+      "role": "admin",
+      "id": "8U3Am_I0rcg"
+    },
+    {
+      "name": "Riya",
+      "password": "riya",
+      "email": "riya@gmail.com",
+      "role": "patient",
+      "id": "cRtqLdG8i6Y"
+    },
+    {
+      "name": "Kiran",
+      "password": "kiran",
+      "email": "kiran@gmail.com",
+      "role": "admin",
+      "id": "Zc7cC0DyWbQ"
+    }
+  ],
+  "doctors": [
+    {
+      "name": "Dr. Cheriyan Akkarappatty",
+      "position": "Consultant",
+      "description": "MBBS, MD, DM (Cardiology)",
+      "time": "10am - 12pm",
+      "image": "https://www.asterwayanad.com/manageAdmin/PhotoDoctor/2020-10-16-09-25-00-cheriyan.jpg",
+      "status": "Booked",
+      "id": "U7RD3LAPFJ0"
+    },
+    {
+      "name": "Dr. Anas Bin Azeez",
+      "position": "ASSISTANT PROFESSOR",
+      "description": "MBBS, MD, DNB(Interventional Cardiology)",
+      "time": "12pm - 2pm",
+      "image": "https://www.asterwayanad.com/manageAdmin/PhotoDoctor/2023-03-17-15-22-54-dr_anees_bin_asees-removebg-preview.png",
+      "id": "qf0bMgCMUvc"
+    },
+    {
+      "name": "Dr. Arun Kumar R",
+      "position": "Consultant",
+      "description": "MBBS,DNB(General medicine)",
+      "time": "11am - 12pm",
+      "image": "https://www.asterwayanad.com/manageAdmin/PhotoDoctor/2025-12-05-12-43-32-DR.%20ARUN%202.jpg",
+      "id": "oxuVINcKLKc"
+    },
+    {
+      "name": "Dr. Anish Kumar",
+      "position": "Senior Consultant",
+      "description": "MBBS, MD, DM ( Gastroenterology)",
+      "time": "9am - 12pm",
+      "image": "https://www.asterwayanad.com/manageAdmin/PhotoDoctor/2020-10-16-09-28-42-anish.jpg",
+      "id": "Q4DQa9pnmXA"
+    },
+    {
+      "name": "Dr. Sreenivas Reddy",
+      "position": "Senior Specialist",
+      "description": "DM (Medical Gastroenterology)",
+      "time": "10am - 12pm",
+      "image": "https://www.asterwayanad.com/manageAdmin/PhotoDoctor/2024-01-24-12-03-55-Dr%20Sreenivasa%20Reddy%20Photo.jpg",
+      "id": "WL64iaMvRkg"
+    },
+    {
+      "name": "Dr. Shiva Prasad K V",
+      "position": "Senior Registrar",
+      "description": "MBBS , DNB (General Surgery)",
+      "time": "2pm - 4pm",
+      "image": "https://www.asterwayanad.com/manageAdmin/PhotoDoctor/2024-01-24-12-06-48-dr%20shivaprasad_.jpg",
+      "id": "JYF-h87Iwr0"
+    },
+    {
+      "name": "Dr. Sreejesh B",
+      "position": "Nephrologist",
+      "description": "MBBS,MD, (General Medicine),DM (Nephrology)",
+      "time": "3pm - 5pm",
+      "image": "https://www.asterwayanad.com/manageAdmin/PhotoDoctor/2020-10-15-12-39-53-sree.jpg",
+      "id": "IafLGhZyg3g"
+    },
+    {
+      "name": "Dr. Sruthi Haridas",
+      "position": "Specialist",
+      "description": "MBBS, MD, DM in Nephrology",
+      "time": "2pm - 4pm",
+      "image": "https://www.asterwayanad.com/manageAdmin/PhotoDoctor/2026-05-02-15-16-30-Dr.Shruthi.jpg",
+      "id": "IWU3KD6Wo28"
+    },
+    {
+      "name": "Dr. Sreejith Paul",
+      "position": "Consultant",
+      "description": "MBBS, MD",
+      "time": "3pm - 5pm",
+      "image": "https://www.asterwayanad.com/manageAdmin/PhotoDoctor/2025-12-08-09-18-26-Dr.Sreejith%20Paul-1.jpg",
+      "id": "Jz8v06UANWU"
+    },
+    {
+      "name": "Dr. Naveen Haridas V",
+      "position": "Senior Specialist",
+      "description": "MBBS, DrNB(Neurosurgery)",
+      "time": "3pm - 5pm",
+      "image": "https://www.asterwayanad.com/manageAdmin/PhotoDoctor/2024-07-17-13-17-42-Dr%20naveen.jpg",
+      "id": "Ip9SrqDWRFs"
+    },
+    {
+      "name": "Dr. Sreeraj K",
+      "position": "Senior Specialist",
+      "description": "MBBS, DrNB(Neurosurgery)",
+      "time": "10am - 12pm",
+      "image": "https://www.asterwayanad.com/manageAdmin/PhotoDoctor/2024-06-15-15-16-55-Dr%20sreejesh.jpg",
+      "id": "i0q0eR5KVRE"
+    },
+    {
+      "name": "Dr. Premitha R",
+      "position": "Senior Consultant",
+      "description": "MBBS , Diploma in Medical Radiation Therapy ",
+      "time": "11am - 2pm",
+      "image": "https://www.asterwayanad.com/manageAdmin/PhotoDoctor/2026-06-06-14-37-58-Dr.%20Premitha%202.jpg",
+      "id": "Uje39mRItOk"
+    },
+    {
+      "name": "Dr. Radhika A K",
+      "position": "Specialist",
+      "description": "MBBS, MD & DNB in Radiation Oncology",
+      "time": "12pm - 4pm",
+      "image": "https://www.asterwayanad.com/manageAdmin/PhotoDoctor/2026-06-06-14-39-22-Dr%20Radhika%202.jpg",
+      "id": "L41mfrYbdlA"
+    },
+    {
+      "name": "Dr. Rajana K Raveendran",
+      "position": "Assistant Professor",
+      "description": "MBBS,DNB(PMR)",
+      "time": "10am - 12pm",
+      "image": "https://www.asterwayanad.com/manageAdmin/PhotoDoctor/2026-01-19-12-35-21-Dr.RAJNA%20NEW.jpg",
+      "id": "iHt92Ho-Nkw"
+    },
+    {
+      "name": "Dr. Vinni P",
+      "position": "Assistant Professor",
+      "description": "MBBS, MD in Physical Medicine & Rehabilitation",
+      "time": "11am - 1pm",
+      "image": "https://www.asterwayanad.com/manageAdmin/PhotoDoctor/2026-04-18-15-51-48-Dr%20Vinni%201.jpg",
+      "id": "gmfg0x9scLw"
+    },
+    {
+      "name": "Dr. Mahesh MS",
+      "position": "Senior Specialist",
+      "description": "MBBS, MS. M ch (Urology)",
+      "time": "3am - 5pm",
+      "image": "https://www.asterwayanad.com/manageAdmin/PhotoDoctor/2020-10-15-12-52-29-mahesh.jpg",
+      "id": "suJ4tesOHsA"
+    },
+    {
+      "name": "Krithika",
+      "position": "Consultant",
+      "description": "MBBS, MD, DM (Cardiology)",
+      "time": "10am - 12pm",
+      "image": "https://i.pinimg.com/1200x/1c/85/2e/1c852ea928150dfcf54c5457dbca0a35.jpg",
+      "status": "Booked",
+      "id": "h2yGWm9tJNU"
+    }
+  ],
+  "appointments": [
+    {
+      "patientName": "Maya",
+      "doctorName": "Dr. Anish Kumar",
+      "date": "2026-06-20",
+      "time": "12:20",
+      "status": "Booked",
+      "id": "z6b12LsuMUI"
+    },
+    {
+      "patientName": "Roshan",
+      "doctorName": "Dr. Sreeraj K",
+      "date": "2026-06-29",
+      "time": "21:22",
+      "status": "Completed",
+      "id": "cpv0_z8uhxQ"
+    },
+    {
+      "patientName": "Anil",
+      "doctorName": "Dr. Anish Kumar",
+      "date": "2026-06-20",
+      "time": "12:20",
+      "status": "Booked",
+      "id": "z6b12LsuMUI"
+    },
+    {
+      "patientName": "Roshan",
+      "doctorName": "Dr. Sreeraj K",
+      "date": "2026-06-29",
+      "time": "21:22",
+      "status": "Booked",
+      "id": "cpv0_z8uhxQ"
+    },
+    {
+      "patientName": "Riyaz",
+      "doctorName": "Dr. Sreeraj K",
+      "date": "2026-06-29",
+      "time": "21:22",
+      "status": "Cancelled",
+      "id": "cpv0_z8uhxQ"
+    }
+  ]
+}
